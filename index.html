@@ -4,92 +4,107 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title></title>
-    <link rel="stylesheet" href="css/style.css"/>
+    <link rel="stylesheet" href="css/style.css" />
   </head>
+
+  <body>
     <header>
       <nav class="menu">
-        <span
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="contact.html">Contact</a>
-    </nav>
+        <span class="logo">Iglesia_FE</span>
+        <div class="links">
+          <a href="inicio">Inicio</a>
+          <a href="evento">Eventos</a>
+          <a href="actividad">Actividades</a>
+          <a href="contacto">Contacto</a>
+        </div>
+      </nav>
     </header>
+
     <main>
-    <section class="hero">
-      <h1>Bienvenidos a la Iglesia Comunidad de Fe</h1>
-      <p>Un lugar donde la fe, la comunidad y el amor se unen para crecer juntos en Cristo.</p>
+      <section class="hero">
+        <h1>Bienvenidos a la Iglesia Comunidad de Fe</h1>
+        <p>
+          Un lugar donde la fe, la comunidad y el amor se unen para crecer
+          juntos en Cristo.
+        </p>
 
-      <div class"buscador">
-        <input type="text" id="input-busqueda"
-        placeholder="Buscar...">
+        <div class="buscador">
+          <input type="text" id="input-busqueda" placeholder="Buscar..." />
 
-        <button type="button">Buscar</button>
-      </div>
-    </section>
-
-    <section>
-
-    </section>
-
-      <section class="destacados">
-        <h2>Destacados</h2>
-        <div class="destacado-item">
-          <h3>Servicio Dominical</h3>
-          <p>Únete a nosotros cada domingo para un servicio lleno de adoración, enseñanza y comunión.</p>
-        </div>
-        <div class="destacado-item">
-          <h3>Estudio Bíblico</h3>
-          <p>Profundiza en la Palabra de Dios con nuestro estudio bíblico semanal los miércoles por la noche.</p>
-        </div>
-        <div class="destacado-item">
-          <h3>Reunión de Jóvenes</h3>
-          <p>Los viernes por la noche, los jóvenes se reúnen para compartir, aprender y crecer juntos en la fe.</p>
+          <button type="button">Buscar</button>
         </div>
       </section>
 
-      <div class="eventos">
-        <h2>Próximos Eventos</h2>
-        <ul>
-          <li>
+      <section class="destacados">
+        <h2>Destacados</h2>
+        <div class="destacados-grid">
+        <div class="destacado-item">
+          <h3>Servicio Dominical</h3>
+          <p>
+            Únete a nosotros cada domingo para un servicio lleno de adoración,
+            enseñanza y comunión.
+          </p>
+        </div>
+        <div class="destacado-item">
+          <h3>Estudio Bíblico</h3>
+          <p>
+            Profundiza en la Palabra de Dios con nuestro estudio bíblico semanal
+            los miércoles por la noche.
+          </p>
+        </div>
+        <div class="destacado-item">
+          <h3>Reunión de Jóvenes</h3>
+          <p>
+            Los viernes por la noche, los jóvenes se reúnen para compartir,
+            aprender y crecer juntos en la fe.
+          </p>
+        </div>
+      </section>
+
+      <section class="feed">
+         <h2>Próximos Eventos</h2>
+        <div class="eventos">
+          <article>
             <h3>Servicio Dominical</h3>
             <p>Domingo 10:00 AM - 12:00 PM</p>
-          </li>
-          <li>
+          </article>
+
+          <article>
             <h3>Estudio Bíblico</h3>
             <p>Miércoles 7:00 PM - 8:30 PM</p>
-          </li>
-          <li>
+          </article>
+
+          <article>
             <h3>Reunión de Jóvenes</h3>
             <p>Viernes 6:00 PM - 8:00 PM</p>
-          </li>
-        </ul>
-      </div>
+          </article>
+        </div>
 
-      <div class="actividades">
-        <h2>Actividades</h2>
-        <ul>
-          <li>
+        <div class="actividades">
+          <h2>Actividades</h2>
+          <article>
             <h3>Clases de Escuela Dominical</h3>
             <p>Domingo 9:00 AM - 10:00 AM</p>
-          </li>
-          <li>
+          </article>
+
+          <article>
             <h3>Grupo de Oración</h3>
             <p>Martes 7:00 PM - 8:00 PM</p>
-          </li>
-          <li>
+          </article>
+
+          <article>
             <h3>Servicio de Alabanza</h3>
             <p>Sábado 5:00 PM - 6:30 PM</p>
-          </li>
-        </ul>
-      </div>
-
+          </article>
+        </div>
+      </section>
 
       <section class="footer">
-      <p>&copy; 2026 Iglesia Comunidad de Fe. Todos los derechos reservados.</p>
-    </section>
-
+        <p>
+          &copy; 2026 Iglesia Comunidad de Fe. Todos los derechos reservados.
+        </p>
+      </section>
     </main>
-
 
     <script src="js/main.js"></script>
   </body>
